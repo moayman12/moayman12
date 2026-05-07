@@ -2,8 +2,7 @@
 
 # 👋 Hi, I'm Mohamed Ayman
 
-### 📊 Data Analyst | Turning Raw Data into Actionable Insights
-
+### 📊 Data Analyst 
 
 </div>
 
